@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Orbitron:wght@400..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@theme{
+    --font-display: 'Bitcount Grid Double',system-ui, sans-serif;
+    --font-search: 'Lato', system-ui, sans-serif;
+    --h1-shadow: 
+    0px 0px 10px #0f0,
+    0px 0px 20px #0f0,
+    0px 0px 30px #0f0,
+    0px 0px 40px #0f0;
+
+}
+
+input::placeholder {
+    text-align: center;
+}
+
+h1{
+    line-clamp: 2;  
+}
+
+
+@layer utilities {
+    .placeholder-hide-on-focus:focus::placeholder {
+        /* Placeholder'ı şeffaflaştırarak gizler */
+        color: transparent; 
+    }
+
+    .placeholder-hide-on-focus:focus::-webkit-input-placeholder {
+        /* Webkit tarayıcıları (Chrome, Safari, Edge) */
+        color: transparent;
+    }
+
+    .placeholder-hide-on-focus:focus::-moz-placeholder {
+        /* Firefox tarayıcısı */
+        color: transparent;
+    }
+}
